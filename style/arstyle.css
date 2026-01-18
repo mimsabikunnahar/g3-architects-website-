@@ -37,6 +37,10 @@ main{
    max-width: 88%;
     margin: 0 auto;
 }
+.section-title{
+    font-size: 2.8rem;
+    font-weight: 700;
+}
 /* header style */
 
 
@@ -95,29 +99,33 @@ main{
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
 }
+  
 .our-features{
     padding: 90px;
     max-width: 490px;
 }
 
 
-.feeature-title{
-    font-size: 2.8rem;
-    font-weight: 700;
-}
+
 #quick-list{
     color: #727272;
     font-weight: 500;
-
+}
 #features{
     color: rgba(255, 144, 14, 1);
 }
 
 
 /* responsive */
-@media screen and (max-width:576px) {
-    .navbar .nav-link{
+@media screen and (max-width:576px){
+    .navbar, .nav-link, .team {
         flex-direction: column;
     }
-    
+ .team-img{
+    grid-template-columns: repeat(1, 1fr);
+ } 
+ .our-features{
+    margin-left: 20px;
+ } 
+
 }
