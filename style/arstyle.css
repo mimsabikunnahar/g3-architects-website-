@@ -1,8 +1,123 @@
 @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
 .work-sans-font {
-  font-family: "Work Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* shared style */
+.display-flex {
+    display: flex;
+
+}
+
+.text-gray {
+    color: #424242;
+}
+
+.text-light-gray {
+    color: #727272;
+}
+
+.bg-light {
+    background-color: rgba(255, 144, 14, 0.1);
+}
+.btn-primary{
+    background-color: rgba(255, 144, 14, 1);
+    color: white;
+    padding: 20px 25px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+main{
+   max-width: 88%;
+    margin: 0 auto;
+}
+/* header style */
+
+
+/* navbar related style */
+.navbar {
+    justify-content: space-between;
+    align-items: center;
+}
+.band{
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.nav-item {
+
+    list-style: none;
+    margin-right: 50px;
+
+}
+
+.nav-link {
+    text-decoration: none;
+    font-weight: 400;
+
+}
+
+.navbar,
+.banner {
+    max-width: 88%;
+    margin: 0 auto;
+}
+/* banner */
+.banner-content{
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-title{
+    font-weight: 700;
+    font-size: 4rem;
+
+}
+.banner-img{
+    width: 100%;
+ 
+
+}
+.team{
+     align-items: center;
+     gap: ;
+     margin-top: 85px;
+}
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.our-features{
+    padding: 90px;
+    max-width: 490px;
+}
+
+
+.feeature-title{
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+#quick-list{
+    color: #727272;
+    font-weight: 500;
+
+#features{
+    color: rgba(255, 144, 14, 1);
+}
+
+
+/* responsive */
+@media screen and (max-width:576px) {
+    .navbar .nav-link{
+        flex-direction: column;
+    }
+    
 }
